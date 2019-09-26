@@ -4,13 +4,13 @@
 * Derrick Teo Chen Wei
 * Sim Wen Jiun
 ![](https://user-images.githubusercontent.com/55526118/65666727-e38ae380-e070-11e9-9a1a-bd9475f6deae.jpg)
-# 2. What is a Battleship game? What is the targeted platform, visual style and audio style we plan to adopt?
+# 2. What is a Battleship game? What is the targeted platform, visual style and audio style we plan to adopt? [Done by:Camillus Hii]
 ## Definition
 Battleship is a strategy game for 2 players.It is played on ruled grid. Players will take turns to call "shots" at the other player's ship. The objective of the game is to completely destroy all the opponent's fleet.
 ## targeted platform, visual style and audio style
 The targeted platform is PCs. As for visual style, we choose to use top down view. Since the game is about war, we plan to use intense, shooting, war related audio to let the players feel more excited.
 
-# 3. Graphical User Interfaces (possible screens)
+# 3. Graphical User Interfaces (possible screens)[Done by:Sim Wen Jiun]
 ## Main Menu Screen
 ![](https://ubistatic19-a.akamaihd.net/ubicomstatic/en-AU/global/media/Battleship-ubicom-SS-01-main_menu_259507.jpg)
 ## Graphical User Interface 1
@@ -20,7 +20,7 @@ The targeted platform is PCs. As for visual style, we choose to use top down vie
 ## Graphical User Interface 3
 ![](https://user-images.githubusercontent.com/55526131/65663943-b76c6400-e06a-11e9-88c1-129b0383aa1f.jpg)
 
-# 4. Description of each GUI listed in (3)
+# 4. Description of each GUI listed in (3) [Done by:Sim Wen Jiun & Camillus Hii]
 ## Main Menu Screen
 The first screen is what the the player will see when starting the game.
 ## Graphical User Interface 1
