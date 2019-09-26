@@ -6,6 +6,7 @@ Battleship is a strategy game for 2 players.It is played on ruled grid. Players 
 The targeted platform is PCs. As for visual style, we choose to use top down view. Since the game is about war, we plan to use intense, shooting, war related audio to let the players feel more excited.
 
 # 3. Graphical User Interfaces (possible screens)
+![](https://www.ultraboardgames.com/img/slideshow/battleship.jpg)
 # 4. Description of each GUI listed in (3)
 # 5. How to play a digital battleship game? (rules or mechanics)
 1. Players will take turns firing shots by calling out grid coordinates
