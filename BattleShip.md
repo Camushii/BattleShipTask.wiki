@@ -36,7 +36,7 @@ The label indicates the player's name and ship location.
 4. Program will tell user when opponent's ship sinks
 5. Winner is determined by who has the most number of ships left
 # 6. Resources we need to prepare for battleship game (images, sounds)
-[Gun blast](https://www.pond5.com/sound-effect/79310877/battleship-gun-blast-1.html)
-[Miss](https://www.pond5.com/sound-effect/67023055/boats-marine-battle-battleship-alarm-collision-medium-distan.html)
-[Hit ](https://www.pond5.com/sound-effect/67023084/boats-marine-battle-battleship-metal-hit-series-7.html)
+1. [Gun blast](https://www.pond5.com/sound-effect/79310877/battleship-gun-blast-1.html)
+2. [Miss](https://www.pond5.com/sound-effect/67023055/boats-marine-battle-battleship-alarm-collision-medium-distan.html)
+3. [Hit ](https://www.pond5.com/sound-effect/67023084/boats-marine-battle-battleship-metal-hit-series-7.html)
 ![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwibxLv97-3kAhVt6nMBHWrvCyUQjRx6BAgBEAQ&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FBattleship&psig=AOvVaw3mz8lGAoy67lAww4_9dGhW&ust=1569566226983799)
