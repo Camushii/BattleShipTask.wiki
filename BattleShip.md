@@ -8,4 +8,10 @@ The targeted platform is PCs. As for visual style, we choose to use top down vie
 # 3. Graphical User Interfaces (possible screens)
 # 4. Description of each GUI listed in (3)
 # 5. How to play a digital battleship game? (rules or mechanics)
+1. Players will take turns firing shots by calling out grid coordinates
+2. The program will prompt user if the opponent's ship is "missed" or "hit"
+3. Red peg on hit coordinates are placed while white peg on a miss
+4. Program will tell user when opponent's ship sinks
+5. Winner is determined by who has the most number of ships left
 # 6. Resources we need to prepare for battleship game (images, sounds)
+[Alarm collision distance](https://www.pond5.com/sound-effect/67023055/boats-marine-battle-battleship-alarm-collision-medium-distan.html)
