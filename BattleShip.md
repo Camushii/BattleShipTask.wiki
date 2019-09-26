@@ -3,7 +3,7 @@
 * Camillus Hii King Lian
 * Derrick Teo Chen Wei
 * Sim Wen Jiun
-![](![IMG_6852](https://user-images.githubusercontent.com/55526118/65666727-e38ae380-e070-11e9-9a1a-bd9475f6deae.jpg))
+![](https://user-images.githubusercontent.com/55526118/65666727-e38ae380-e070-11e9-9a1a-bd9475f6deae.jpg)
 # 2. What is a Battleship game? What is the targeted platform, visual style and audio style we plan to adopt?
 ## Definition
 Battleship is a strategy game for 2 players.It is played on ruled grid. Players will take turns to call "shots" at the other player's ship. The objective of the game is to completely destroy all the opponent's fleet.
