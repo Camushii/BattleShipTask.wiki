@@ -1,6 +1,1 @@
-![](https://steamcdn-a.akamaihd.net/steam/apps/227900/header.jpg?t=1447357173)
-
-![](https://user-images.githubusercontent.com/55526141/65662421-dbc64180-e066-11e9-907f-93554b98fc1f.jpg)
-
-lalalalalalalala
-
+https://www.liveabout.com/thmb/zntwYNk-Xu15FsAnHH_YIBCegUQ=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-526898494-5bae5cbccff47e0026b4df20.jpg
