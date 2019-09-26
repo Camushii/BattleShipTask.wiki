@@ -11,6 +11,7 @@ The targeted platform is PCs. As for visual style, we choose to use top down vie
 ## Graphical User Interface 1
 ![](https://user-images.githubusercontent.com/55526131/65663836-7b390380-e06a-11e9-8294-d80e4d795a5b.jpg)
 ## Graphical User Interface 2
+![](https://user-images.githubusercontent.com/55526131/65663839-7bd19a00-e06a-11e9-966a-527d08bef88c.jpg)
 ## Graphical User Interface 3
 
 # 4. Description of each GUI listed in (3)
