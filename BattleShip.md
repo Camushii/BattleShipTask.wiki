@@ -29,13 +29,13 @@ To make the game more interesting, we add some special ability for different typ
 The player is choosing a target. The grid that is being chose will be indicated with the red dot. When the player move the dot, the red dot at the previous grid chosen will slowly disappear.
 ## Graphical User Interface 3
 The label indicates the player's name and ship location.
-# 5. How to play a digital battleship game? (rules or mechanics)
+# 5. How to play a digital battleship game? (rules or mechanics) [Done by: Derrick Teo]
 1. Players will take turns firing shots by calling out grid coordinates
 2. The program will prompt user if the opponent's ship is "missed" or "hit"
 3. Red peg on hit coordinates are placed while white peg on a miss
 4. Program will tell user when opponent's ship sinks
 5. Winner is determined by who has the most number of ships left
-# 6. Resources we need to prepare for battleship game (images, sounds)
+# 6. Resources we need to prepare for battleship game (images, sounds) [Done by: Derrick Teo]
 ## 1. Images
 * ![](https://www.mobygames.com/images/promo/original/4b84731c684b44fdba838ecfad3b3215.jpg)
 * ![](https://images-na.ssl-images-amazon.com/images/I/71tDGeZXwSL.jpg)
