@@ -9,9 +9,10 @@ The targeted platform is PCs. As for visual style, we choose to use top down vie
 ## Main Game Screen
 ![](https://www.ultraboardgames.com/img/slideshow/battleship.jpg)
 ## Graphical User Interface 1
+https://user-images.githubusercontent.com/55526131/65663836-7b390380-e06a-11e9-8294-d80e4d795a5b.jpg
 ## Graphical User Interface 2
 ## Graphical User Interface 3
-https://user-images.githubusercontent.com/55526131/65663943-b76c6400-e06a-11e9-88c1-129b0383aa1f.jpg
+
 # 4. Description of each GUI listed in (3)
 # 5. How to play a digital battleship game? (rules or mechanics)
 1. Players will take turns firing shots by calling out grid coordinates
