@@ -9,7 +9,7 @@ The targeted platform is PCs. As for visual style, we choose to use top down vie
 ## Main Game Screen
 ![](https://www.ultraboardgames.com/img/slideshow/battleship.jpg)
 ## Graphical User Interface 1
-https://user-images.githubusercontent.com/55526131/65663836-7b390380-e06a-11e9-8294-d80e4d795a5b.jpg
+![](https://user-images.githubusercontent.com/55526131/65663836-7b390380-e06a-11e9-8294-d80e4d795a5b.jpg)
 ## Graphical User Interface 2
 ## Graphical User Interface 3
 
