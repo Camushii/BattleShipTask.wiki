@@ -13,8 +13,17 @@ The targeted platform is PCs. As for visual style, we choose to use top down vie
 ## Graphical User Interface 2
 ![](https://user-images.githubusercontent.com/55526131/65663839-7bd19a00-e06a-11e9-966a-527d08bef88c.jpg)
 ## Graphical User Interface 3
+![](https://user-images.githubusercontent.com/55526131/65663943-b76c6400-e06a-11e9-88c1-129b0383aa1f.jpg)
 
 # 4. Description of each GUI listed in (3)
+## Main Game Screen
+The first screen that the player will see when starting the game.
+## Graphical User Interface 1
+The player is using a special power by launching missiles at two targets. The GUI is showing the missiles, the player's ship and the player's attacking target location.
+## Graphical User Interface 2
+The player is choosing a target.
+## Graphical User Interface 3
+The label indicates the player's name and ship location.
 # 5. How to play a digital battleship game? (rules or mechanics)
 1. Players will take turns firing shots by calling out grid coordinates
 2. The program will prompt user if the opponent's ship is "missed" or "hit"
