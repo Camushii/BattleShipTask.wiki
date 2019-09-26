@@ -17,7 +17,7 @@ The targeted platform is PCs. As for visual style, we choose to use top down vie
 
 # 4. Description of each GUI listed in (3)
 ## Main Game Screen
-The first screen that the player will see when starting the game.
+The first screen is what the the player will see when starting the game.
 ## Graphical User Interface 1
 The player is using a special power by launching missiles at two targets. The GUI is showing the missiles, the player's ship and the player's attacking target location.
 ## Graphical User Interface 2
